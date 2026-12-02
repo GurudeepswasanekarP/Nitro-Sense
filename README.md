@@ -1,6 +1,6 @@
 # 🎮 Nitro-Sense - Take Control of Your Nitro Laptop
 
-[![Download Nitro-Sense](https://img.shields.io/badge/Download-Nitro--Sense-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GurudeepswasanekarP/Nitro-Sense)
+[![Download Nitro-Sense](https://img.shields.io/badge/Download-Nitro--Sense-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GurudeepswasanekarP/Nitro-Sense/releases)
 
 ## 🌟 What Is Nitro-Sense?
 
@@ -37,7 +37,7 @@ Nitro-Sense recreates the feel of Acer’s NitroSense control center for users w
 
 Visit this link to download the application:
 
-[Download Nitro-Sense from GitHub](https://github.com/GurudeepswasanekarP/Nitro-Sense)
+[Download Nitro-Sense from GitHub](https://github.com/GurudeepswasanekarP/Nitro-Sense/releases)
 
 Open the link in your web browser. The GitHub page is the official starting point for the download. Use the download area on that page to get the application files. After the download finishes, follow the project’s run instructions to start Nitro-Sense on your computer.
 
@@ -46,9 +46,9 @@ On Windows, open the same link in your browser, download the application from th
 ## 🚀 Getting Started
 
 1. Open your web browser.
-2. Go to the Nitro-Sense download page: [https://github.com/GurudeepswasanekarP# 🎮 Nitro-Sense - Take Control of Your Nitro Laptop
+2. Go to the Nitro-Sense download page: [https://github.com/GurudeepswasanekarP/Nitro-Sense/releases 🎮 Nitro-Sense - Take Control of Your Nitro Laptop
 
-[![Download Nitro-Sense](https://img.shields.io/badge/Download-Nitro--Sense-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GurudeepswasanekarP/Nitro-Sense)
+[![Download Nitro-Sense](https://img.shields.io/badge/Download-Nitro--Sense-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GurudeepswasanekarP/Nitro-Sense/releases)
 
 ## 🌟 Overview
 
@@ -97,7 +97,7 @@ Nitro-Sense is for Acer Nitro laptop owners who want a dedicated control panel f
 
 Visit this link to download the application:
 
-[Download Nitro-Sense](https://github.com/GurudeepswasanekarP/Nitro-Sense)
+[Download Nitro-Sense](https://github.com/GurudeepswasanekarP/Nitro-Sense/releases)
 
 Open the link in your web browser. The page is the official starting point for the application download. Use the page to download Nitro-Sense. Keep the page open while the download is in progress so you can return to it if needed. The download link is the same link shown at the top of this page.
 
@@ -123,7 +123,7 @@ During gaming, you can use Nitro-Sense to check temperatures, fan activity, and 
 Nitro-Sense is an unofficial NitroSense-style control center for Acer Nitro laptops. It includes fan control, power modes, keyboard RGB, battery monitoring, and system monitoring.
 
 **How do I download Nitro-Sense?**  
-Visit this link to download the application: [https://github.com/GurudeepswasanekarP/Nitro-Sense](https://github.com/GurudeepswasanekarP/Nitro-Sense). Open the page in your browser and use it to download the application.
+Visit this link to download the application: [https://github.com/GurudeepswasanekarP/Nitro-Sense/releases](https://github.com/GurudeepswasanekarP/Nitro-Sense/releases). Open the page in your browser and use it to download the application.
 
 **Can I open the download page on Windows?**  
 Yes. Open your web browser on Windows and go to the link above. Visit this link to download the application.
